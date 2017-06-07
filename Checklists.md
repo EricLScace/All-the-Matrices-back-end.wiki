@@ -1,7 +1,7 @@
 # Checklist: set up back-end Rails API template
 
-[x] Download this template.
-[x] Unzip and rename the template directory.
+1. Download this template.
+1. Unzip and rename the template directory.
 [x] Empty README.md and fill with your own content.
 [x] Move into the new project and git init.
 [x] Install dependencies with bundle install.=
