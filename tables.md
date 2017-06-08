@@ -1,4 +1,4 @@
-# Tables
+# Tables, Object Relationship Model, Entity Relationship Diagram
 
 ## v1.0 minimum compliant version
 
@@ -8,16 +8,16 @@ User authentication is provided with the template.
 ### Matrices
 * primary key
 * code_prefix: float; e.g., 7.5
-* manufacturer: manufacturer_id
+* manufacturer: manufacturer_id (has_one)
 * code_suffix: integer; 250
-* normal_typeface: typeface_id
-* auxiliary_typeface_1: typeface_id
-* auxiliary_typeface_2: typeface_id
+* normal_typeface: typeface_id (has_one)
+* auxiliary_typeface_1: typeface_id (has_one)
+* auxiliary_typeface_2: typeface_id (has_one)
 
 _Notes:_
 2. The normal and auxiliary position may contain two entirely different typefaces. Example: 24∆142 contains Bodoni Book 24-pt in normal position, and Century 18-pt expanded in auxiliary position.
 3. The auxiliary position may carry two faces; e.g., 14∆94 contains Bodoni 14-pt in the normal position, and Bodoni 14-pt italics & small caps in the auxiliary position. While these are represented as two typefaces in the table, in user presentation one only needs to present the name of the second face (assuming all other Typeface columns are identical).
-4. Many-many bidirectional relationship between matrices and typefaces. However, each of the 3 typeface columns in the Matrices table has only one typeface.
+4. Each of the 3 typeface columns in the Matrices table has only one typeface. A typeface belongs to its entry in the Matrix. A Typeface may belong to many matrices.
 
 ### Typeface parameter tables
 > In alphabetical order:
