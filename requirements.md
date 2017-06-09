@@ -1,6 +1,6 @@
 # V1.0 requirements
 ## General requirements
-- [x] [User stories](./user-stories.md) before coding.
+- [x] [User stories](user-stories) before coding.
 - [ ] Wireframes before coding.
 - [x] Object Role Model to define the database table structure before coding.
 - [x] [Technical presentation]('./All the Mats v1.pdf')
@@ -40,7 +40,7 @@
     - [ ] How problems were solved along the way, in a way that makes sense according to industry practices.
     - [ ] Identify personal spin/creative elements.
     - [ ] Any unsolved problems.
-  - [ ] [User stories](./user-stories.md)
+  - [ ] [User stories](user-stories)
   - [ ] Wireframe(s)
   - [ ] Link to live app.
 
