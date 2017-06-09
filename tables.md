@@ -1,74 +1,83 @@
 # Tables, Object Relationship Model, Entity Relationship Diagram
 
-## v1.0 minimum compliant version
+## v1.0
+![Entity Relationship Diagram](./data_structures_v1.png)
+### Users
+User authentication is provided with the template. It provides a `user_id` for authenticated users.
 
-### Admin user authentication
-User authentication is provided with the template.
+### Owners
+Potential owners of matrices must register as a user, and hold a current authN token in order to claim/change ownership of matrices.
+
+The Owners table contains:
+* `owner_id: primary key`
+* `name: text` Name provided by registered user. _Note:_ This name is unrelated to the `username` employed for authentication.
+* `organization: text` Optional name of the owner's organization. For future use in searching for existing owners of a matrix.
+
+_Relationships:_
+* A 1:1 relationship exists between owners and registered users.
+* A many-to-many relationship exists between owners and matrices, implemented through the `owners_matrices` join table.
+* If all owners of a matrix are removed, the matrix listing still persists.
+* If a matrix is deleted, its owners still persist.
 
 ### Matrices
-* primary key
-* code_prefix: float; e.g., 7.5
-* manufacturer: manufacturer_id (has_one)
-* code_suffix: integer; 250
-* normal_typeface: typeface_id (has_one)
-* auxiliary_typeface_1: typeface_id (has_one)
-* auxiliary_typeface_2: typeface_id (has_one)
+The Matrices table contains:
+* `matrix_id: primary key`
+* `manufacturer: manufacturer_id` (belongs_to) mandatory
+* `code_prefix: float` The digits before the manufacturer's symbol e.g., `5.5` in a matrix code of `5.5∆9`. Mandatory
+* `code_suffix: integer` mandatory; e.g., `250`
+* `normal_typeface: typeface_id` (has_one) mandatory
+* `auxiliary_typeface_1: typeface_id` (has_one) optional
+* `auxiliary_typeface_2: typeface_id` (has_one) optional
 
 _Notes:_
 2. The normal and auxiliary position may contain two entirely different typefaces. Example: 24∆142 contains Bodoni Book 24-pt in normal position, and Century 18-pt expanded in auxiliary position.
 3. The auxiliary position may carry two faces; e.g., 14∆94 contains Bodoni 14-pt in the normal position, and Bodoni 14-pt italics & small caps in the auxiliary position. While these are represented as two typefaces in the table, in user presentation one only needs to present the name of the second face (assuming all other Typeface columns are identical).
-4. Each of the 3 typeface columns in the Matrices table has only one typeface. A typeface belongs to its entry in the Matrix. A Typeface may belong to many matrices.
+
+_Relationships:_
+* Each of the 3 typeface columns in the Matrices table has only one typeface. A Typeface belongs to its entry in the matrix row. A Typeface may belong to many matrices.
 
 ### Typeface parameter tables
 > In alphabetical order:
-#### Fonts
-* primary key
-* font: text; e.g., Bodini
+> #### Faces
+> * `face_id: primary key`
+> * `face: text` e.g., `italic`
 >
-#### Optical_Sizes
-* primary key
-* optical_size: float; e.g., 7.5 (points)
+> #### Fonts
+> * `font_id: primary key`
+> * `font: text` e.g., `Bodini`
 >
-#### Weights
-* primary key
-* weight: text; e.g., bold
+> #### Optical_Sizes
+> * `optical_size_id: primary key`
+> * `optical_size: float` e.g., `7.5` (in points)
 >
-#### Widths
-* primary key
-* width: text; e.g., condensed
+> #### Orientations
+> * `orientation_id: primary key`
+> * `orientation: text` e.g., `vertical`
 >
-#### Faces
-* primary key
-* face: text; e.g., italic
+> #### Weights
+> * `weight_id: primary key`
+> * `weight: text` e.g., `bold`
 >
-### Orientations
-* primary key
-* orientation: text; e.g., vertical
->
-### Manufacturers
-* primary key
-* name: text; e.g., 'Linotype'
-* symbol: text; e.g., '∆'
+> #### Widths
+> * `width_id: primary key`
+> * `width: text` e.g., `condensed`
+
+#### Manufacturers
+* `manufacturer_id: primary key`
+* `name: text` e.g., `Linotype`. _Note:_ In this version only Linotype matrices are loaded into the tables.
+* `symbol: text` e.g., `∆`
 
 ### Typefaces join table
 A join table that unifies font, optical_size, weight, width, face and orientation:
-* primary key
-* font: font_id
-* optical_size: optical_size_id
-* weight: weight_id
-* width: width_id
-* face: face_id
-* orientation: orientation_id
+* `typeface_id: primary key`
+* `font: font_id`
+* `optical_size: optical_size_id`
+* `weight: weight_id`
+* `width: width_id`
+* `face: face_id`
+* `orientation: orientation_id`
 
 _Notes:_
-1. The columns are in the order normally used in a typeface description presented to users; e.g., "Bodoni 7½ pt bold condensed italic". Note the use of vulgar fractions for representing fractional point sizes.
+1. The columns are in the order normally used in a typeface description presented to users; e.g., "Bodoni 7½ pt bold condensed italic". Note the use of vulgar fractions for representing fractional point sizes; conversion to vulgar fractions is the responsibility of the client.
 2. Only rarely is a typeface oriented vertically.
-3. All relationships are many-to-many bi-directional.
-
-### Matrices_Typefaces join table
-This join table faciliates look-ups; e.g., "which matrices contain a specific (or partially-described) typeface"
-* primary key
-* matrix_id
-* typeface_id
-
-### Matrices_Manufacturers join tabkle
+3. All typeface parameter relationships are has_many/belongs-to.

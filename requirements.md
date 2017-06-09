@@ -1,21 +1,21 @@
-# V1.0 project requirements
+# V1.0 requirements
 ## General requirements
 - [x] [User stories](./user-stories.md) before coding.
-5. Wireframes before coding.
-6. Object Role Model to define the database table structure before coding.
+- [ ] Wireframes before coding.
+- [ ] Object Role Model to define the database table structure before coding.
 - [x] [Technical presentation]('./All the Mats v1.pdf')
   * _Note:_ Revisions to the scope of the project occurred after this draft.
 - [x] Schedule. _Note:_ The current schedule is in the repo.
+- [ ] Two GitHub repos: front end & back end (see below).
 - [x] Frequent commits: see GitHub history.
 
 ## App requirements
-2. API that is securely accessed by the browser client.
-3. Minimum 4 RESTful routes for GET, POST, PATCH/PUT, DELETE.
-4. Data changes must be authenticated.
-5. User can only change data 'owned' by the user.
-2. Basic user authentication: sign-up, sign-in, sign-out, change password.
-3. CRUD in a SQL database.
-7. Two GitHub repos: front end & back end (see below).
+- [ ] API that is securely accessed by the browser client.
+- [ ] Minimum 4 RESTful routes for GET, POST, PATCH/PUT, DELETE.
+- [ ] Data changes must be authenticated.
+- [ ] User can only change data 'owned' by the user.
+- [ ] Basic user authentication: sign-up, sign-in, sign-out, change password.
+- [ ] CRUD in a SQL database.
 
 ## Front end requirements
 1. Javascript app that:
