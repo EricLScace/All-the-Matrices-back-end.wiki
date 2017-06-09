@@ -4,25 +4,31 @@
 * Registration may be invoked anytime when not logged in.
 
 #### What
-* Inputs
-  * _authentication credentials:_
-    * `log-in ID`: poorly named `email` in the authentication API.
-    * `password` (entered twice)
-  * `name` of user; e.g., `John Smith`.
-  * `organization`: optional
-  * `email`: optional, enhancement to v1.
-* Responses:
-  * Registered successfully. Since the new user was not logged in, user will be automatically logged in.
-  * Passwords not identical.
+Successful user registration requires the client to successfully complete 3 API events:
+1. Authentication: `POST sign-up`
+1. Authentication: `POST sign-in`
+1. Owner: `POST owners`
+
+The following applies to the last step:
+
+_Inputs_
+* authn token
+* `name` of user; e.g., `John Smith`.
+* `organization`: optional
+
+_Response:_
+* Success or failure.
 
 #### Required data interchange
-* To server:
-  * Inputs. _Note:_ Client is expected to verify both password entries are equal before calling server.
-  * `user_id` if logged in
-* From server:
-  * Success/failure
-  * `user_id`
+_To server:_
+* authn token
+* `name` of user; e.g., `John Smith`.
+* `organization`: optional
+
+_From server:_
+* Success/failure
 
 #### References
 1. [Authentication API: sign-up](../API/authn-signup.md)
+2. [Authentication API: sign-in](../API/authn-signin.md)
 2. [Owner API: new](../API/owner-new.md)
