@@ -10,20 +10,20 @@ Alphabetical order:
   * Users API:
 * Licenses:
   * [Creative Commons](creative-commons)
-  * [General Assembly](./license/GA.md)
-  * [GNU](./license/gnu.md)
-  * [MIT](./MIT.md)
-* [Project requirements](./requirements.md)
-* [Rails API template set-up checklist](./rails-api-template-set-up.md)
-* [Tables](./tables.md)
+  * [General Assembly](GA)
+  * [GNU](gnu)
+  * [MIT](MIT)
+* [Project requirements](requirements)
+* [Rails API template set-up checklist](rails-api-template-set-up)
+* [Tables](tables)
 * User Interface:
   * User:
-    * [log-in](../UI/log-in.md)
-    * [log-out](../UI/log-out.md)
-    * [register a new user](../UI/register.md)
-    * [settings: change password, etc](../UI/change-settings.md)
-  * [Matrix: view a matrix; set & change quantity owned](../UI/view-matrix.md)
-* [User stories](./user-stories.md)
+    * [log-in](log-in)
+    * [log-out](log-out)
+    * [register a new user](register)
+    * [settings: change password, etc](change-settings)
+  * [Matrix: view a matrix; set & change quantity owned](view-matrix)
+* [User stories](user-stories)
 
 
 ## Dev process
