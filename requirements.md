@@ -10,12 +10,12 @@
 - [x] Frequent commits: see GitHub history.
 
 ## App requirements
-- [ ] API that is securely accessed by the browser client.
-- [ ] Minimum 4 RESTful routes for GET, POST, PATCH/PUT, DELETE.
-- [ ] Data changes must be authenticated.
-- [ ] User can only change data 'owned' by the user.
-- [ ] Basic user authentication: sign-up, sign-in, sign-out, change password.
-- [ ] CRUD in a SQL database.
+- [x] API that is securely accessed by the browser client.
+- [x] Minimum 4 RESTful routes for GET, POST, PATCH/PUT, DELETE.
+- [x] Data changes must be authenticated.
+- [x] User can only change data 'owned' by the user.
+- [x] Basic user authentication: sign-up, sign-in, sign-out, change password.
+- [x] CRUD in a SQL database.
 
 ## Front end requirements
 - [ ] Javascript app that:

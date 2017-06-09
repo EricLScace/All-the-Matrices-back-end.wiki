@@ -10,7 +10,7 @@ Potential owners of matrices must register as a user, and hold a current authN t
 
 The Owners table contains:
 * `owner_id: primary key`
-* `name: text` Name provided by registered user. _Note:_ This name is unrelated to the `username` employed for authentication.
+* `name: text` Name provided by registered user. _Note:_ This name is unrelated to the `username` employed for authentication. Required.
 * `organization: text` Optional name of the owner's organization. For future use in searching for existing owners of a matrix.
 
 _Relationships:_
@@ -19,25 +19,31 @@ _Relationships:_
 * If all owners of a matrix are removed, the matrix listing still persists.
 * If a matrix is deleted, its owners still persist.
 
+_Data sources and updates_
+* The client-side sign-up (registration) dialog also solicits user name and organization.
+* Client-side settings dialog allows users to change their name and organization details.
+
 ### Matrices
 The Matrices table contains:
 * `matrix_id: primary key`
-* `manufacturer: manufacturer_id` (belongs_to) mandatory
+* `manufacturer: manufacturMer_id` (belongs_to) mandatory
 * `code_prefix: float` The digits before the manufacturer's symbol e.g., `5.5` in a matrix code of `5.5∆9`. Mandatory
 * `code_suffix: integer` mandatory; e.g., `250`
 * `normal_typeface: typeface_id` (has_one) mandatory
 * `auxiliary_typeface_1: typeface_id` (has_one) optional
 * `auxiliary_typeface_2: typeface_id` (has_one) optional
 
+The values in the Matrices table are set via table seeding from a Linotype matrix database provided by Frank Romano. In v1 these values cannot be editted by users.
+
 _Notes:_
 2. The normal and auxiliary position may contain two entirely different typefaces. Example: 24∆142 contains Bodoni Book 24-pt in normal position, and Century 18-pt expanded in auxiliary position.
 3. The auxiliary position may carry two faces; e.g., 14∆94 contains Bodoni 14-pt in the normal position, and Bodoni 14-pt italics & small caps in the auxiliary position. While these are represented as two typefaces in the table, in user presentation one only needs to present the name of the second face (assuming all other Typeface columns are identical).
 
-_Relationships:_
-* Each of the 3 typeface columns in the Matrices table has only one typeface. A Typeface belongs to its entry in the matrix row. A Typeface may belong to many matrices.
+_Relationships:_ Each of the 3 typeface columns in the Matrices table has only one typeface. A Typeface belongs to its entry in the matrix row. A Typeface may belong to many matrices.
 
 ### Typeface parameter tables
-> In alphabetical order:
+The values in these tables are set through table seeding. In v1 these tables cannot be edited by users. The parameter tables are, in alphabetical order:
+
 > #### Faces
 > * `face_id: primary key`
 > * `face: text` e.g., `italic`
@@ -78,6 +84,5 @@ A join table that unifies font, optical_size, weight, width, face and orientatio
 * `orientation: orientation_id`
 
 _Notes:_
-1. The columns are in the order normally used in a typeface description presented to users; e.g., "Bodoni 7½ pt bold condensed italic". Note the use of vulgar fractions for representing fractional point sizes; conversion to vulgar fractions is the responsibility of the client.
 2. Only rarely is a typeface oriented vertically.
 3. All typeface parameter relationships are has_many/belongs-to.

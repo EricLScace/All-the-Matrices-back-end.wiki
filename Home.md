@@ -2,6 +2,10 @@
 
 # Index
 * [APIs](./API/api-intro.md)
+  * Authentication API:
+  * Matrix API:
+  * Owner API:
+  * Users API:
 * Licenses:
   * [Creative Commons](./license/creative-commons.md)
   * [General Assembly](./license/GA.md)
@@ -10,13 +14,20 @@
 * [Project requirements](./requirements.md)
 * [Rails API template set-up checklist](./rails-api-template-set-up.md)
 * [Tables](./tables.md)
+* User Interface:
+  * User:
+    * [log-in](../UI/log-in.md)
+    * [log-out](../UI/log-out.md)
+    * [register a new user](../UI/register.md)
+    * [settings: change password, etc](../UI/change-settings.md)
+  * [Matrix: view a matrix; set & change quantity owned](../UI/view-matrix.md)
 * [User stories](./user-stories.md)
 
 
 ## Dev process
 - [x] After receiving the project prompt, decide what kind of app to make.
 - [x] Begin sketching some rough wireframes for how the front end will look and act.
-- [ ] Define data the front-end will need from the back-end, and how that data will be used.
+- [x] Define data the front-end will need from the back-end, and how that data will be used.
 - [x] Create an ERD.
 - [ ] Create two repos that your project will use, and add READMEs to both.
 - [ ] Create a simple front-end with HTML and CSS based (loosely) on your wireframes.
