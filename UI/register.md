@@ -2,7 +2,6 @@
 
 #### When
 * Registration may be invoked anytime when not logged in.
-* A logged-in user may register another new user while logged in.
 
 #### What
 * Inputs
@@ -13,7 +12,7 @@
   * `organization`: optional
   * `email`: optional, enhancement to v1.
 * Responses:
-  * Registered successfully. _Note:_ If user was not logged in, user will be automatically logged in. If user is logged in, the registration of another user will be acknowledged but the logged-in user does not change.
+  * Registered successfully. Since the new user was not logged in, user will be automatically logged in.
   * Passwords not identical.
 
 #### Required data interchange
@@ -22,7 +21,7 @@
   * `user_id` if logged in
 * From server:
   * Success/failure
-  * `user_id` if user was logged-in as a result of registration
+  * `user_id`
 
 #### References
 1. [Authentication API: sign-up](../API/authn-signup.md)

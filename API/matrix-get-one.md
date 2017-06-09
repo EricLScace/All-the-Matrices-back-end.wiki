@@ -1,4 +1,4 @@
-# Matrix API: fetch 1 matrix
+# Matrix API: fetch one matrix
 
 ## `GET /matrix`
 
@@ -15,19 +15,18 @@ curl --include --request GET http://localhost:4741/matrix \
         "symbol": "∆",
         "code_suffix": '"$SUFFIX"'
       }
-      "user_id": '"$ID"'
-      }
     }'
 ```
 
 ```sh
-ID=1
 TOKEN=BAhJIiVlZDI……93b9f
 PREFIX=7.5
 SUFFIX=16
-scripts/user.sh
+scripts/matrix-get-one.sh
 ```
-_Note:_ See this [StackOverflow](https://stackoverflow.com/questions/17029902/using-curl-post-with-variables-defined-in-bash-script-functions) about quotes in `curl` scripts. This needs to be tested carefully.
+_Notes:_
+1. See this [StackOverflow](https://stackoverflow.com/questions/17029902/using-curl-post-with-variables-defined-in-bash-script-functions) about quotes in `curl` scripts. This needs to be tested carefully.
+2. The authentication utility provides the server with `user_id` associated with a valid authN token; therefore, the API does not require the client to provide `user_id`.
 
 #### Response:
 
