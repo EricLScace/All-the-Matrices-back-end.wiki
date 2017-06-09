@@ -6,7 +6,7 @@
 
 ```sh
 curl --include --request PATCH http://localhost:4741/matrix/"$MATRIXID" \
-  --header "Authorization: Token token=$TOKEN"
+  --header "Authorization: Token token=$TOKEN" \
   --header "Content-Type: application/json" \
   --data '{
       "version": "1.0",

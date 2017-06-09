@@ -31,6 +31,7 @@ This API is used during user registration and user updates to settings.
 | Function        | Verb   | URI Pattern            | Controller#Action |
 |-----------------|--------|------------------------|-------------------|
 | [register new owner](./owner-new.md) | POST | `/owners` | `owners#register` |
+| [view my owner info](./owner-show.md) | GET | `/owners` | `owners#show` |
 | [change settings](./owner-chsettings.md) | PATCH | `/owners/:id` | `owners#changesettings` |
 
 _Note:_ v1 does not include a procedure for a user to remove herself from the owner or user-authentication tables.

@@ -10,7 +10,7 @@ Typically the client invokes this method on the API after:
 
 ```sh
 curl --include --request POST http://localhost:4741/owners \
-  --header "Authorization: Token token=$TOKEN"
+  --header "Authorization: Token token=$TOKEN" \
   --header "Content-Type: application/json" \
   --data '{
       "version": "1.0",
