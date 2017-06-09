@@ -77,4 +77,4 @@ _From server:_
 
 
 #### References
-[Matrix API: get-one](../API/matrix-get-one.md)
+[Matrix API: get-one](matrix-get-one)

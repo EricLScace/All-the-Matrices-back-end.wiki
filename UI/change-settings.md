@@ -35,5 +35,5 @@ Settings dialog allows the user to:
 
 
 #### References
-1. [Authentication API: change-password](../API/authn-chpwd.md)
-1. [Owner API: change-settings](../API/owner-chsettings.md)
+1. [Authentication API: change-password](authn-chpwd)
+1. [Owner API: change-settings](owner-chsettings)

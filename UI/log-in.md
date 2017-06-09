@@ -24,4 +24,4 @@ A user may log-in whenever the user is not already logged-in.
     * authN token
 
 #### References
-[Authentication API: sign-in](../API/authn-login.md)
+[Authentication API: sign-in](authn-login)

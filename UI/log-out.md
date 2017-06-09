@@ -19,4 +19,4 @@ A user may log-out whenever the user is logged-in.
   * success/failure
 
 #### References
-[Authentication API: sign-out](../API/authn-logoff.md)
+[Authentication API: sign-out](authn-logoff)

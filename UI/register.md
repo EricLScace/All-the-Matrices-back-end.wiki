@@ -29,6 +29,6 @@ _From server:_
 * Success/failure
 
 #### References
-1. [Authentication API: sign-up](../API/authn-signup.md)
-2. [Authentication API: sign-in](../API/authn-signin.md)
-2. [Owner API: new](../API/owner-new.md)
+1. [Authentication API: sign-up](authn-signup)
+2. [Authentication API: sign-in](authn-signin)
+2. [Owner API: new](owner-new)
