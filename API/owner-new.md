@@ -32,23 +32,6 @@ _Notes:_
 
 #### Response:
 
-To allow the client to re-use code in rendering the result, the response is of the same form as that for viewing a matrix.
-
 ```md
-HTTP/1.1 200 OK
-Content-Type: application/json; charset=utf-8
-{
-  "version": "1.0",
-  "matrix": {
-    "matrix_id": "176",
-    "code": "7.5∆16",
-    "typeface_normal": "7½ point Opticon",
-    "typeface_auxiliary1": "italics",
-    "typeface_auxiliary2": "small caps"
-  },
-  "owners_matrices": {
-    "owner": "Firefly Press",
-    "quantity": "3"
-  }
-}
+HTTP/1.1 204 No Content
 ```
