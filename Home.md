@@ -3,13 +3,13 @@
 # Index
 
 Alphabetical order:
-* [APIs](./API/api-intro.md)
+* [APIs](api-intro)
   * Authentication API:
   * Matrix API:
   * Owner API:
   * Users API:
 * Licenses:
-  * [Creative Commons](./license/creative-commons.md)
+  * [Creative Commons](creative-commons)
   * [General Assembly](./license/GA.md)
   * [GNU](./license/gnu.md)
   * [MIT](./MIT.md)
