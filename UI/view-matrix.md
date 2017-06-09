@@ -51,18 +51,30 @@ _Notes:_
   Firefly Press owns 2 sets of this matrix.
   ```
 
-#### Required data interchange
-* To server:
-  * Matrix code prefix & suffix.
-  * If logged-in:
-    * `user_id`
-    * authN token
-    * if updating the number of matrix sets owned, the new number.
-* From server:
-  * Normal, Auxiliary1, Auxiliary2 Typeface parameters as three strings.
-  * For logged-in users with valid authN tokens:
-    * Quantity-owned
-    * Owner (user's `organization` if defined; else user's `name`)
+#### Required data interchange: view a matrix
+_To server:_
+* Matrix code prefix, manufacturer_symbol & suffix. _Note:_ Although v1 assumes Linotype as the manufacturer, the symbol is included in the API call now for future compatibility.
+* If logged-in:
+  * `user_id`
+  * authN token
+
+_From server:_
+* Normal, Auxiliary1, Auxiliary2 Typeface parameters as three strings.
+* For logged-in users with valid authN tokens:
+  * Quantity-owned
+  * Owner (user's `organization` if defined; else user's `name`)
+
+#### Required data interchange: define ownership of a matrix sets
+
+_To server:_
+* `user_id`
+* authN token
+* 'matrix_id'
+* number of sets owned
+
+_From server:_
+* Success or failure.
+
 
 #### References
 [Matrix API: get-one](../API/matrix-get-one.md)

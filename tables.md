@@ -23,15 +23,22 @@ _Data sources and updates_
 * The client-side sign-up (registration) dialog also solicits user name and organization.
 * Client-side settings dialog allows users to change their name and organization details.
 
+### owners_matrices
+The owners-matrices table is a join that identifies which owners own which matrices. The table contains:
+* `owner_matrix_id: primary key`
+* `matrix_id: reference`
+* `owner_id: reference`
+* `quantity: integer` must be 0 or positive.
+
 ### Matrices
 The Matrices table contains:
 * `matrix_id: primary key`
-* `manufacturer: manufacturMer_id` (belongs_to) mandatory
+* `manufacturer: manufacturer_id` (belongs_to) mandatory
 * `code_prefix: float` The digits before the manufacturer's symbol e.g., `5.5` in a matrix code of `5.5∆9`. Mandatory
 * `code_suffix: integer` mandatory; e.g., `250`
-* `normal_typeface: typeface_id` (has_one) mandatory
-* `auxiliary_typeface_1: typeface_id` (has_one) optional
-* `auxiliary_typeface_2: typeface_id` (has_one) optional
+* `typeface_normal: typeface_id` (has_one) mandatory
+* `typeface_auxiliary1: typeface_id` (has_one) optional
+* `typeface_auxiliary2: typeface_id` (has_one) optional
 
 The values in the Matrices table are set via table seeding from a Linotype matrix database provided by Frank Romano. In v1 these values cannot be editted by users.
 

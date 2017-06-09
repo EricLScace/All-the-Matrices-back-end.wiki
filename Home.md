@@ -1,6 +1,8 @@
 **Welcome to the All-the-Matrices wiki!**
 
 # Index
+
+Alphabetical order:
 * [APIs](./API/api-intro.md)
   * Authentication API:
   * Matrix API:
