@@ -2,9 +2,16 @@
 
 # Index
 * [APIs](./API/api-intro.md)
+* Licenses:
+  * [Creative Commons](./license/creative-commons.md)
+  * [General Assembly](./license/GA.md)
+  * [GNU](./license/gnu.md)
+  * [MIT](./MIT.md)
+* [Project requirements](./requirements.md)
 * [Rails API template set-up checklist](./rails-api-template-set-up.md)
 * [Tables](./tables.md)
 * [User stories](./user-stories.md)
+
 
 ## Dev process
 - [x] After receiving the project prompt, decide what kind of app to make.
@@ -23,7 +30,7 @@
 - [ ] When main features are finished, begin working on stretch goals and icebox features.
 - [ ] Finish your documentation. Make it high-quality.
 
-#### Holding pen for references:
+## References:
 * [full stack project requirements](https://git.generalassemb.ly/ga-wdi-boston/full-stack-project)
 * [full stack project presentation requirements](https://github.com/ga-wdi-boston/full-stack-project-practice)
 * [Linotype: The Film — trailer](https://www.youtube.com/watch?v=avDuKuBNuCk)
