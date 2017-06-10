@@ -16,6 +16,12 @@
 - [x] Follow the [Rails API template checklist](rails-api-template-cklist) to set up the back end template.
 - [ ] Follow the [Heroku checklist](heroku-cklist) to set up the Heroku production hosting location.
 
+## Create & seed tables
+- [ ] Edit the db/seed.rb file to import seed data into the tables.
+- [ ] `psql` checks:
+  * SHOW TABLES; lists the tables.
+  * TABLE _table-name_ lists the content of the table.
+
 - [ ] Create a simple front-end with HTML and CSS based (loosely) on your wireframes.
 
 

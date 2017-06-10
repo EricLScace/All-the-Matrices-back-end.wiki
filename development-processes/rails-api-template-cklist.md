@@ -25,7 +25,6 @@ This template follows the standard project structure in Rails 4.
 - [x] Verify database name is not `rails-api-template_…`, but rather has the correct project name. If not
   - [ ] Drop the existing databases: `bin/rake db:drop`
   - [ ] Verify the renaming steps in the `Start` section above were done correctly, and repeat the database setup above
-- [ ] Database migrations etc must also be run on heroku with `heroku run rake db:migrate`
 
 -----
 ### Reset Database without dropping
