@@ -1,21 +1,32 @@
-**Welcome to the All-the-Matrices wiki!**
+# Welcome to the All-the-Matrices wiki!
 
-# Index
-
-Alphabetical order:
+## Index
+Alphabetical order by topic:
 * [APIs](api-intro)
-  * Authentication API:
+  * [Authentication API](api-intro):
+    * [change password](authn-chpwd)
+    * [log in](authn-login)
+    * [log off](authn-logoff)
+    * [register as new user](authn-signup)
   * Matrix API:
+    * [find a matrix](matrix-get-one)
+    * [register ownership of matrix set](matrix-own)
   * Owner API:
-  * Users API:
+    * [change settings](owner-chsettings)
+    * [register name, email, organization](owner-new)
+    * [fetch registered owner data](owner-show)
+  * Users API (not used in V1):
+    * [get all registered users](users-get-all)
+    * [get one registered user](users-get-one)
+* [Development process & checklists](dev-cklist):
+  * [Rails API template set-up checklist](rails-api-template-set-up)
 * Licenses:
   * [Creative Commons](creative-commons)
   * [General Assembly](GA)
   * [GNU](gnu)
   * [MIT](MIT)
 * [Project requirements](requirements)
-* [Rails API template set-up checklist](rails-api-template-set-up)
-* [Tables](tables)
+* [Tables, ORM, ERD](tables)
 * User Interface:
   * User:
     * [log-in](log-in)
@@ -25,30 +36,16 @@ Alphabetical order:
   * [Matrix: view a matrix; set & change quantity owned](view-matrix)
 * [User stories](user-stories)
 
-
-## Dev process
-- [x] After receiving the project prompt, decide what kind of app to make.
-- [x] Begin sketching some rough wireframes for how the front end will look and act.
-- [x] Define data the front-end will need from the back-end, and how that data will be used.
-- [x] Create an ERD.
-- [ ] Create two repos that your project will use, and add READMEs to both.
-- [ ] Create a simple front-end with HTML and CSS based (loosely) on your wireframes.
-- [x] Use our `rails-api-template` for your back-end. It already includes authentication.
-- [x] After you have an ERD, check with a consultant to ensure your data model is appropriate for your goals.
-- [ ] Then build the models and migrations to represent this data.
-- [ ] Test your models using the Rails console
-- [ ] Test your API endpoints using curl. You may also write automated tests in RSpec if you choose.
-- [ ] Before working on the front-end application, ensure all back-end endpoints work as expected.
-- [ ] Test, commit, and deploy often! Test, commit, deploy! Test your deployments!
-- [ ] When main features are finished, begin working on stretch goals and icebox features.
-- [ ] Finish your documentation. Make it high-quality.
+## Contributors:
+Eric Scace wrote all the documentation and code.
 
 ## References:
 * [full stack project requirements](https://git.generalassemb.ly/ga-wdi-boston/full-stack-project)
 * [full stack project presentation requirements](https://github.com/ga-wdi-boston/full-stack-project-practice)
 * [Linotype: The Film — trailer](https://www.youtube.com/watch?v=avDuKuBNuCk)
 
-## Licenses
-
-1. All content is licensed under a CC­BY­NC­SA 4.0 license.
-1. All software code is licensed under GNU GPLv3. For commercial use or alternative licensing, please contact legal@ga.co.
+## Licenses:
+1. All content is licensed under a [CC­BY­NC­SA 4.0 license](creative-commons).
+1. All software code is licensed under [GNU GPLv3](gnu).
+2. See also [General Assembly](GA) and [MIT](MIT) license terms.
+2. For commercial use or alternative licensing, please contact legal@ga.co.
