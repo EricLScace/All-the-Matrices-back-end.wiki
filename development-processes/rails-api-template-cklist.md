@@ -8,9 +8,9 @@ This template follows the standard project structure in Rails 4.
 - [x] Empty `README.md` and fill with your own content.
 - [x] Move into the new project and `git init`.
 - [x] Install dependencies with `bundle install`.
-- [x] Rename your app module in `config/application.rb` (change `RailsApiTemplate`).
-- [x] Rename your project database in `config/database.yml` (change '`rails-api-template`').
------
+- [x] Rename your app module in `config/application.rb` (change `RailsApiTemplate` in line beginning `Module`).
+- [x] Rename your project database in `config/database.yml` (change '`rails-api-template`' in first line).
+
 ## Key generation:
 - [x] Create a `.env` for sensitive settings (`touch .env`)
 - [x] Generate new development secret (`bundle exec rake secret`)
@@ -18,17 +18,16 @@ This template follows the standard project structure in Rails 4.
 - [x] Generate new test secret (`bundle exec rake secret`)
 - [x] Store it in `.env` with keys `SECRET_KEY_BASE_TEST={key}`
 - [x] Verify the `.env` file is listed in `.gitignore` as one not to include in the repo
------
 
 ## Database initialization
 
 - [x] Setup your database with `bin/rake db:nuke_pave` or `bundle exec rake db:nuke_pave`.
-- [ ] Verify database name is not `rails-api-template_…`, but rather has the correct project name. If not
-  - [ ] Verify the renaming steps in the `Start` section above were done correctly.
-  - [ ]
-- [x]
+- [x] Verify database name is not `rails-api-template_…`, but rather has the correct project name. If not
+  - [ ] Drop the existing databases: `bin/rake db:drop`
+  - [ ] Verify the renaming steps in the `Start` section above were done correctly, and repeat the database setup above
 - [ ] Database migrations etc must also be run on heroku with `heroku run rake db:migrate`
 
+-----
 ### Reset Database without dropping
 This is not a task developers should run often, but it is sometimes necessary.
 

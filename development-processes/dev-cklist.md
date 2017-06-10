@@ -13,11 +13,11 @@
 - [x] Clone one of the two Git repo wikis on your laptop in a 3rd directory.
 
 ## Back-end set-up
-- [ ] Follow the [Rails API template checklist](rails-api-template-cklist) to set up the back end template.
-- [ ]
+- [x] Follow the [Rails API template checklist](rails-api-template-cklist) to set up the back end template.
+- [ ] Follow the [Heroku checklist](heroku-cklist) to set up the Heroku production hosting location.
 
 - [ ] Create a simple front-end with HTML and CSS based (loosely) on your wireframes.
-- [x] Use our `rails-api-template` for your back-end. It already includes authentication.
+
 
 - [ ] Then build the models and migrations to represent this data.
 - [ ] Test your models using the Rails console
