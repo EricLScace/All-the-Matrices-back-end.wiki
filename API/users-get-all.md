@@ -1,4 +1,5 @@
 # Users API: fetch all users
+
 ## GET /users
 
 #### Request:
