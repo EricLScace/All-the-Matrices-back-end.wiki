@@ -20,7 +20,7 @@ Reference: [Rails Heroku setup guide](https://git.generalassemb.ly/ga-wdi-boston
 - [ ] `heroku run rake db:seed` to seed database (if you've defined seed scripts).
 - [ ] `heroku run rake db:examples` if there are examples to update.
 
-The app is located at `https://appname.heroku.com`.
+The app is located at `https://appname.herokuapp.com`.
 The Heroku repo is located at `https://git.heroku.com/{appname}.git`.
 
 ## Verify result
