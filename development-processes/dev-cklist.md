@@ -27,7 +27,7 @@
   - [x] Use `!` operator to ensure only validated seed data gets into the table; e.g., `Name.create!()`
   - [x] Use `.find_or_create_by!` method to prevent duplicating rows in a table; e.g., `Name.find_or_create_by({some parameters})`
   - [x] Useful indirect reference syntax: ` OpticalSize.find(typeface.optical_size_id).points`
-- [x] Test your models using the Rails console
+- [x] Test your models using `bin/rails dbconsole`
   - [x] `psql` useful checking commands:
     * `\dt` lists the tables.
     * `TABLE table-name` lists the content of the table.

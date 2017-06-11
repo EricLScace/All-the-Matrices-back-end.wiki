@@ -14,7 +14,9 @@ Reference: [Rails Heroku setup guide](https://git.generalassemb.ly/ga-wdi-boston
 - [x] `heroku create {appname}` creates a new empty app. If no `appname` is specified, an auto-generated name is created.
 - [ ] `git remote -v` Verify your remote repos; you should see a fetch and push entry for heroku.
 - [ ] `git push heroku master` to load the current master from the repo
-- [ ] `heroku run rake db:migrate` to set up the database
+- [ ] `heroku run rake db:migrate` to set up the database. Helpful reversals:
+  - [ ] `heroku run rake db:rollback` to back-up one migration.
+  - [ ] `heroku run rake db:migrate VERSION=0` to undo all migrations & start over
 - [ ] `heroku run rake db:seed` to seed database (if you've defined seed scripts).
 - [ ] `heroku run rake db:examples` if there are examples to update.
 
