@@ -31,10 +31,10 @@
   - [x] `psql` useful checking commands:
     * `\dt` lists the tables.
     * `TABLE table-name` lists the content of the table.
-
+- [ ] Test & develop & re-test your API endpoints using `curl`. You may also write automated tests in `RSpec` if you choose.
 
 - [ ] Create a simple front-end with HTML and CSS based (loosely) on your wireframes.
-- [ ] Test your API endpoints using `curl`. You may also write automated tests in `RSpec` if you choose.
+
 - [ ] Before working on the front-end application, ensure all back-end endpoints work as expected.
 - [ ] Test, commit, and deploy often! Test, commit, deploy! Test your deployments!
 - [ ] When main features are finished, begin working on stretch goals and icebox features.
