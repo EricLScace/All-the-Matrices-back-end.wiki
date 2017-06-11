@@ -23,16 +23,7 @@ While defined by the authentication utility, these API calls are not employed in
 |-----------------|--------|------------------------|-------------------|
 | [fetch all users](users-get-all) | GET  | `/users` | `users#index` |
 | [fetch 1 user](users-get-one) | GET  | `/users/:id` | `users#show` |
-
-## Owner API
-
-This API is used during user registration and user updates to settings.
-
-| Function        | Verb   | URI Pattern            | Controller#Action |
-|-----------------|--------|------------------------|-------------------|
-| [register new owner](owner-new) | POST | `/owners` | `owners#register` |
-| [view my owner info](owner-show) | GET | `/owners` | `owners#show` |
-| [change settings](owner-chsettings) | PATCH | `/owners` | `owners#changesettings` |
+| [change settings](users-chsettings) | PATCH | `/users/:id` | `users#update` |
 
 _Note:_ v1 does not include a procedure for a user to remove herself from the owner or user-authentication tables.
 
