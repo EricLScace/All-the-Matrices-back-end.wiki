@@ -43,6 +43,7 @@ Eric Scace wrote all the documentation and code.
 * [full stack project requirements](https://git.generalassemb.ly/ga-wdi-boston/full-stack-project)
 * [full stack project presentation requirements](https://github.com/ga-wdi-boston/full-stack-project-practice)
 * [Linotype: The Film — trailer](https://www.youtube.com/watch?v=avDuKuBNuCk)
+* [Linotype matrix identification publications](http://www.circuitousroot.com/artifice/letters/press/compline/typography/matrix/mergenthaler/)
 
 ## Licenses:
 1. All content is licensed under a [CC­BY­NC­SA 4.0 license](creative-commons).

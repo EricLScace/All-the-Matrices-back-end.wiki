@@ -1,11 +1,11 @@
 # Matrix API: change quantities owned for a set of matrices
 
-## `PATCH /matrix/:id`
+## `PATCH /own-matrix`
 
 #### Request:
 
 ```sh
-curl --include --request PATCH http://localhost:4741/matrix/"$MATRIXID" \
+curl --include --request PATCH http://localhost:4741/own-matrix \
   --header "Authorization: Token token=$TOKEN" \
   --header "Content-Type: application/json" \
   --data '{
@@ -16,18 +16,16 @@ curl --include --request PATCH http://localhost:4741/matrix/"$MATRIXID" \
 ```
 
 ```sh
-MATRIXID=176
 TOKEN=BAhJIiVlZDI……93b9f
 QUANTITY=3
 scripts/matrix-own.sh
 ```
-_Notes:_
-1. See this [StackOverflow](https://stackoverflow.com/questions/17029902/using-curl-post-with-variables-defined-in-bash-script-functions) about quotes in `curl` scripts. This needs to be tested carefully.
-2. The authentication utility provides the server with `user_id` associated with a valid authN token; therefore, the API does not require the client to provide `user_id`.
+
+_Note:_ The authentication utility provides the server with authenticated `user_id` associated with a valid authN token.
 
 #### Response:
 
-To allow the client to re-use code in rendering the result, the response is of the same form as that for viewing a matrix.
+_Note:_ To allow the client to re-use code in rendering the result, the response is of the same form as that for viewing a matrix.
 
 ```md
 HTTP/1.1 200 OK
