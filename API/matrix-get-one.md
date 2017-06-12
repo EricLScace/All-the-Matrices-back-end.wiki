@@ -25,7 +25,9 @@ SUFFIX=16
 scripts/matrix-get-one.sh
 ```
 _Notes:_
-Anyone can search the database without logging in.
+1. Anyone can search the database without logging in.
+2. If not logged in, the token portion of the header should be omitted.
+3. If logged in, the token portion of the header must be present to receiver ownership data in the response.
 
 #### Response:
 
@@ -35,7 +37,7 @@ Content-Type: application/json; charset=utf-8
 {
   "version": "1.0",
   "matrix": {
-    "code": "7.5∆16",
+    "code": "Linotype 7.5∆16",
     "normal_typeface": "7½ pt Opticon",
     "aux1_typeface": "italic",
     "aux2_typeface": "small cap"

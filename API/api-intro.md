@@ -32,4 +32,4 @@ _Note:_ v1 does not include a procedure for a user to remove herself from the ow
 | Function        | Verb   | URI Pattern            | Controller#Action |
 |-----------------|--------|------------------------|-------------------|
 | [fetch 1 matrix](matrix-get-one) | GET | `/matrix` | `matrices#show` |
-| [set quantity owned](matrix-own) | PATCH | `/matrix/:id` | `matrices#own` |
+| [set quantity owned](matrix-own) | PATCH | `/own-matrix` | `matrices#own` |
