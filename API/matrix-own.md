@@ -10,7 +10,11 @@ curl --include --request PATCH http://localhost:4741/own-matrix \
   --header "Content-Type: application/json" \
   --data '{
       "version": "1.0",
-      "quantity": '"$QUANTITY"'
+      "matrix": {
+        "code_prefix": "'"$PREFIX"'",
+        "symbol": "∆",
+        "code_suffix": "'"$SUFFIX"'",
+        "quantity": "'"$QUANTITY"'"
       }
     }'
 ```
@@ -38,10 +42,21 @@ Content-Type: application/json; charset=utf-8
     "typeface_normal": "7½ point Opticon",
     "typeface_auxiliary1": "italics",
     "typeface_auxiliary2": "small caps"
-  },
-  "owners_matrices": {
     "owner": "Firefly Press",
     "quantity": "3"
   }
 }
+```
+
+If no matrix is found:
+
+```md
+HTTP/1.1 204 No Content
+```
+
+If quantity is omitted:
+
+
+```md
+HTTP/1.1 400 Bad Request
 ```
