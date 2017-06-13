@@ -23,8 +23,8 @@ This template follows the standard project structure in Rails 4.
 
 - [x] Setup your database with `bin/rake db:nuke_pave` or `bundle exec rake db:nuke_pave`.
 - [x] Verify database name is not `rails-api-template_…`, but rather has the correct project name. If not
-  - [ ] Drop the existing databases: `bin/rake db:drop`
-  - [ ] Verify the renaming steps in the `Start` section above were done correctly, and repeat the database setup above
+  - [x] Drop the existing databases: `bin/rake db:drop`
+  - [x] Verify the renaming steps in the `Start` section above were done correctly, and repeat the database setup above
 
 -----
 ### Reset Database without dropping

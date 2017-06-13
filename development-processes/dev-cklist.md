@@ -21,8 +21,8 @@
 - [x] Verify in each table:
   - [x] `belongs_to :author` in migration has a corresponding `has_many :books` in the model file.
   - [ ] Does `dependent :destroy` need to be included in the model with the `has_many`?
-  - [ ] Useful validations to consider in the model file:
-    - [ ] `validates :{column_name}, uniqueness: true` prevents duplicate entries for that column
+  - [x Useful validations to consider in the model file:
+    - [x] `validates :{column_name}, uniqueness: true` prevents duplicate entries for that column
 - [x] Edit the db/seed.rb file to import seed data into the tables.
   - [x] Use `!` operator to ensure only validated seed data gets into the table; e.g., `Name.create!()`
   - [x] Use `.find_or_create_by!` method to prevent duplicating rows in a table; e.g., `Name.find_or_create_by({some parameters})`
@@ -31,11 +31,12 @@
   - [x] `psql` useful checking commands:
     * `\dt` lists the tables.
     * `TABLE table-name` lists the content of the table.
-- [ ] Test & develop & re-test your API endpoints using `curl`. You may also write automated tests in `RSpec` if you choose.
+- [x] Test & develop & re-test your API endpoints using `curl`. You may also write automated tests in `RSpec` if you choose.
 
-- [ ] Create a simple front-end with HTML and CSS based (loosely) on your wireframes.
+## Front-end set-up
+- [x] Before working on the front-end application, ensure all back-end endpoints work as expected.
+- [ ] Follow the [browser template checklist](browser-template-cklist).
 
-- [ ] Before working on the front-end application, ensure all back-end endpoints work as expected.
-- [ ] Test, commit, and deploy often! Test, commit, deploy! Test your deployments!
+- [x] Test, commit, and deploy often! Test, commit, deploy! Test your deployments!
 - [ ] When main features are finished, begin working on stretch goals and icebox features.
 - [ ] Finish your documentation. Make it high-quality.
