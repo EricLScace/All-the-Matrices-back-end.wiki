@@ -54,7 +54,7 @@ If no matrix is found:
 HTTP/1.1 204 No Content
 ```
 
-If quantity is omitted:
+If quantity is omitted, or not an integer >= 0:
 
 
 ```md
