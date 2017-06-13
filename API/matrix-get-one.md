@@ -41,8 +41,6 @@ Content-Type: application/json; charset=utf-8
     "normal_typeface": "7½ pt Opticon",
     "aux1_typeface": "italic",
     "aux2_typeface": "small cap"
-  },
-  "owners_matrices": {
     "owner": "Firefly Press",
     "quantity": "0"
   }
