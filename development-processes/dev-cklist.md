@@ -67,10 +67,10 @@ If there are conflicts, work through each one with the team to resolve them. Com
 - [ ] Create a pull request to the `development` branch on the GitHub repo.
 - [ ] Review the pull request as a team:
 - [ ] Are the contents approved (design & code review)?
-  - [ ] Can it be merged automatically?
-  - [ ] Discuss how to resolve any merge conflicts. One team member implements the resolutions and pushes an updated `development` branch onto GitHub repo.
-  - [ ] Other members rebase their copies of `development` and their feature brancdes.
-  - [ ] Pull request can be approved & merged when all conflicts are resolved.
+    - [ ] Can it be merged automatically? If conflicts are identified, the `git merge` process will suspend with a conflict error message. Resolve as follows:
+    - [ ] `git status` will list the files in conflict. Discuss resolution with team members.
+    - [ ] The developer of the feature branch  implements the resolutions. Use `git add` (or `git rm`) to re-stage (or remove) each file with its resolution.
+    - [ ] `git rebase --continue` to resume the rebase processr… or abort the rebase and rollback as if it was never attempted with `git rebase --abort`. _N.b.:_ Personal perspective: It seems more sensible to abort the rebase into `development`, have the developer rebase her local `development` and resolve the conflicts locally, and then push to the repo and issue a new pull request.
 
 ### Integrating into production
 When next version of app is ready to deploy:
