@@ -22,7 +22,7 @@ _Response:_
 #### Required data interchange
 _To server:_
 * authn token
-* `name` of user; e.g., `John Smith`.
+* `email` of user; e.g., `john@smith.com`.
 * `organization`: optional
 
 _From server:_
