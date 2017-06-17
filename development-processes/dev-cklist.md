@@ -60,7 +60,8 @@ Bring your local version of `development` current, and rebase your `new-feature-
 - [ ] `git pull --rebase development`
 - [ ] `git checkout new-feature-name`
 - [ ] `git rebase development`
-If there are conflicts, work through each one with the team to resolve them. Commit each resolution. Repeat above steps.
+If there are conflicts, work through each one with the team to resolve them; see the following section. Commit each resolution. Repeat above steps.
+- [ ] Use commits and `git push origin feature-name` to back-up incremental work to the repo, especially before taking breaks.
 
 ### Integrating completed feature branch
 - [ ] Push the feature branch into the GitHub repo: `git push origin new-feature-name`
