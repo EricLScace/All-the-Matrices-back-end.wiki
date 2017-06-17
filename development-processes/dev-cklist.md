@@ -20,8 +20,8 @@
 - [x] Then build the models and migrations to represent this data.
 - [x] Verify in each table:
   - [x] `belongs_to :author` in migration has a corresponding `has_many :books` in the model file.
-  - [ ] Does `dependent :destroy` need to be included in the model with the `has_many`?
-  - [x Useful validations to consider in the model file:
+  - [x] Does `dependent :destroy` need to be included in the model with the `has_many`?
+  - [x] Useful validations to consider in the model file:
     - [x] `validates :{column_name}, uniqueness: true` prevents duplicate entries for that column
 - [x] Edit the db/seed.rb file to import seed data into the tables.
   - [x] Use `!` operator to ensure only validated seed data gets into the table; e.g., `Name.create!()`
@@ -35,8 +35,52 @@
 
 ## Front-end set-up
 - [x] Before working on the front-end application, ensure all back-end endpoints work as expected.
-- [ ] Follow the [browser template checklist](browser-template-cklist).
+- [x] Follow the [browser template checklist](browser-template-cklist).
 
+## Repo management
+
+### Initial setup
+- [ ] In each repo (e.g., front- and back-end), create a `development` branch in addition to the `master` (default). All new feature development will be done as branches off `development`. `Master` preserves the current production release.
+- [ ] For team development, configure `settings/branches` on both `development` and `master` to protect these branches, as follows (requires administrator privileges on the repo):
+  - [ ] Check `Protect this branch.`
+  - [ ] Check `Require pull request before merging.`
+  - [ ] Check `Dismiss stale pull request approvals when new commits are pushed.`
+  - [ ] Check `Require status checks to pass before merging.`
+  - [ ] Check `Require branches to be up to date before merging.`
+  - [ ] Check `Include administrators.`
+
+### Starting work on new feature
+- [ ] `git checkout development`
+- [ ] Bring your local copy of development up to date: `git pull origin development`
+- [ ] Create the new feature branch: `git checkout -b nw-feature-name`
+
+### Start of work session (at least daily)
+Bring your local version of `development` current, and rebase your `new-feature-name` branch on the current state of  `development`, as follows:
+- [ ] `git checkout development`
+- [ ] `git pull --rebase development`
+- [ ] `git checkout new-feature-name`
+- [ ] `git rebase development`
+If there are conflicts, work through each one with the team to resolve them. Commit each resolution. Repeat above steps.
+
+### Integrating completed feature branch
+- [ ] Push the feature branch into the GitHub repo: `git push origin new-feature-name`
+- [ ] Create a pull request to the `development` branch on the GitHub repo.
+- [ ] Review the pull request as a team:
+- [ ] Are the contents approved (design & code review)?
+  - [ ] Can it be merged automatically?
+  - [ ] Discuss how to resolve any merge conflicts. One team member implements the resolutions and pushes an updated `development` branch onto GitHub repo.
+  - [ ] Other members rebase their copies of `development` and their feature brancdes.
+  - [ ] Pull request can be approved & merged when all conflicts are resolved.
+
+### Integrating into production
+When next version of app is ready to deploy:
+- [ ] `git checkout master`
+- [ ] `git merger development`
+- [ ] `git push origin master`
+- [ ] For back end, follow the [heroku deployment steps](heroku-cklist).
+- [ ] For front end, follow the [browser template deployment steps](browser-template-cklist).
+
+## After minimum requirements met
 - [x] Test, commit, and deploy often! Test, commit, deploy! Test your deployments!
 - [ ] When main features are finished, begin working on stretch goals and icebox features.
 - [ ] Finish your documentation. Make it high-quality.

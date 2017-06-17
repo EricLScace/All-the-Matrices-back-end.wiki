@@ -5,19 +5,17 @@ A user may log-in whenever the user is not already logged-in.
 
 #### What
 * Inputs:
-  * log-in ID
+  * log-in email
   * password
-  * name
-  * organization
 * Responses:
   * Success contains:
-    * `user_id` and remainder of newly-created user record
+    * `user_id` and remainder of user record
     * authN token
   * Failure
 
 #### Required data interchange
 * To server:
-  * log-in ID
+  * log-in email
   * password
 * From server:
   * success/failure
