@@ -4,6 +4,7 @@
 * Browser:
   * Handlebars
   * Bootstrap
+    * Almost fits on a iPhone5.
   * SCSS/SASS
   * Font Awecome icons integrated; click on gear icon for settings
   * Authentication employs a delegated click-handler on the `authn` `<div>`
@@ -69,6 +70,7 @@ Alphabetical order by topic:
     * [settings: change password, etc](change-settings)
   * [Matrix: view a matrix; set & change quantity owned](view-matrix)
 * [User stories](user-stories)
+* [Wireframes](wireframes)
 
 ## Contributors:
 Eric Scace wrote all the documentation and code.
