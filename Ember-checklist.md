@@ -11,8 +11,14 @@
     ```
 - [ ] Globally install the Ember CLI:
   `npm install -g ember-cli`
-- [ ] Globally install Bower, a package manager that maintains front-end dependencies up-to-date (including jQuery, Ember and QUnit):
+
+- [ ] _Note:_ Although this step was in the Ember Get Started guide, `npm install` states Bower is deprecated in favor of WebPack. Skipping this step for now.
+
+```
+Globally install Bower, a package manager that maintains front-end dependencies up-to-date (including jQuery, Ember and QUnit):
     `npm install -g bower`
+```
+
 - [ ] On OS X and other UNIX-like systems, install Watchman v4.x or later. Watchman provides Ember CLI a more effective way to watch project changes. _Note 1:_ `Nodewatcher` has trouble with large trees on OS X; `Watchman` solves these problems. [Watchman documentation](https://facebook.github.io/watchman/)
     `brew install watchman`
     _Note 2:_ `npm` has a similarly-named watchman package which is not what we want. If `npm watchman` is installed, a warning similar to the following will occur:
