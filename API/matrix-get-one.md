@@ -1,5 +1,7 @@
 # Matrix API: fetch one matrix
 
+**Deprecated — Use `GET /find-matrix` [here](find-matrix) instead.**
+
 ## `GET /matrix`
 
 #### Request:
@@ -25,6 +27,7 @@ SUFFIX=16
 scripts/matrix-get-one.sh
 ```
 _Notes:_
+**Deprecated — Use `GET /find-matrix` [here](find-matrix) instead.**
 1. Anyone can search the database without logging in.
 2. If not logged in, the token portion of the header should be omitted.
 3. If logged in, the token portion of the header must be present to receiver ownership data in the response.
@@ -52,3 +55,4 @@ If no matrix is found:
 ```md
 HTTP/1.1 204 No Content
 ```
+**Deprecated — Use `GET /find-matrix` [here](find-matrix) instead.**
