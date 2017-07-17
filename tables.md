@@ -1,7 +1,6 @@
-# Tables, Object Relationship Model, Entity Relationship Diagram
+# v0.1 Tables, Object Relationship Model, Entity Relationship Diagram
+![Entity Relationship Diagram](data-structures-v0-1.png)
 
-## v1.0
-![Entity Relationship Diagram](data-structures-v1.png)
 ### Users
 User authentication is provided with the template. It provides a `user_id` for authenticated users.
 

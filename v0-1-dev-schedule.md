@@ -1,0 +1,16 @@
+### v0.1 dev schedule
+- [x] 2017 Jun 07 Wed: complete user stories that meet project requirements. _Revised, completed 2017 Jun 08 Thu._
+- [x] 2017 Jun 08 Thu: complete ORM, ERD and table design to support user stories. _Completed 2017 Jun 09 Fri._
+- [x] 2017 Jun 08 Thu: complete API design to support user stories. _Completed 2017 Jun 09 Fri._
+- [x] 2017 Jun 09 Fri: set up back-end template. _Completed 2017 Jun 10 Sat._
+- [x] 2017 Jun 09 Fri: Build and seed tables. _Completed 2017 Jun 11 Sun, except for some wiki doc updates._
+- [x] 2017 Jun 10 Sat: Complete pseudo-code & code for back-end.
+  - [x] modifications to sign-up, user, users for name & organization.
+  - [x] add matrix-get-one. _Completed 2017 Jun 12 Mon_
+  - [x] add matrix-own.
+- [x] 2017 Jun 11 Sun: Update wireframes & UX flow.
+- [x] 2017 Jun 11 Sun: Complete pseudo-code for front-end.
+- [x] 2017 Jun 12 Mon: Complete coding & test of front-end.
+- [x] 2017 Jun 13 Tue: Complete remaining documentation.
+- [x] 2017 Jun 14 Wed: Initial presentation & review.
+- [x] 2017 Jun 25 Sun: Final resubmission of v0.1.
