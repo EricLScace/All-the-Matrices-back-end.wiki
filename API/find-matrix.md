@@ -14,7 +14,8 @@ curl --include --request GET http://localhost:4741/find-matrix \
       "version": "1.0",
       "matrix": {
         "optical_size": ["12", "10"],
-        "font_name": ["Helvetica"]
+        "font_aux": ["Helvetica"]
+        "font_normal": ["Helvetica"]
         …etc…see Note 4
       }
     }'
@@ -30,7 +31,7 @@ _Notes:_
 1. Anyone can search the database without logging in.
 2. If not logged in, the token portion of the header should be omitted.
 3. If logged in, the token portion of the header must be present to receiver ownership data in the response.
-4. The following keys are permitted for search terms. One or more search values may be listed; the values _must_ be in an array. The search result is an AND for each key, and an OR for each value. In the example above, the search is for (`font_name` = `Helvetica`) AND (`optical_size` = `12` OR `10`). Omitted keys match any value.
+4. The following keys are permitted for search terms. One or more search values may be listed; the values _must_ be in an array. The search result is an AND for each key, and an OR for each value. In the example above, the search is for `Helvetica` font in either the `_aux` or `_normal` position on the matrix, AND (`optical_size` = `12` OR `10`). Omitted keys match any value. Keys with empty arrays also match any value.
 
 **Permitted Keys:**
 
